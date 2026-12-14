@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "clipshift"
+version = "0.1.0"
+description = "Find off-by-N audio/transcript misalignment and data problems in speech (ASR/TTS) dataset manifests, without the original transcripts."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Muhammad Hassaan" }]
+keywords = ["asr", "speech", "whisper", "dataset", "data-quality", "nemo", "common-voice", "alignment"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Intended Audience :: Science/Research",
+]
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+audio = ["soundfile>=0.12"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+clipshift = "clipshift.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/hassaanop-commits/clipshift"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clipshift"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

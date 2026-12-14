@@ -1,0 +1,91 @@
+{
+  "summary": {
+    "rows": 600,
+    "hours": 0.844,
+    "alignment_mode": "duration+hypothesis",
+    "shifted_rows": 389,
+    "shifted_share": 0.6483,
+    "issues_by_severity": {
+      "info": 2
+    },
+    "issues_by_code": {
+      "duplicate_text": 2
+    }
+  },
+  "alignment": {
+    "mode": "duration+hypothesis",
+    "usable_rows": 600,
+    "rate_model": {
+      "intercept": 2.2973,
+      "slope": 1.0501,
+      "robust_sd": 0.2317
+    },
+    "offset_profile": {
+      "3": -0.0092,
+      "2": 0.2733,
+      "1": 0.3325,
+      "0": 0.3634,
+      "-1": -0.0127,
+      "-2": 0.0119,
+      "-3": -0.0079
+    },
+    "segments": [
+      {
+        "start": 0,
+        "end": 209,
+        "offset": 0,
+        "rows": 210,
+        "evidence": 0.0,
+        "corr_here": 0.938,
+        "corr_zero": 0.938,
+        "confidence": "-"
+      },
+      {
+        "start": 210,
+        "end": 420,
+        "offset": 1,
+        "rows": 211,
+        "evidence": 1244.02,
+        "corr_here": 0.903,
+        "corr_zero": 0.049,
+        "confidence": "high"
+      },
+      {
+        "start": 421,
+        "end": 421,
+        "offset": -2,
+        "rows": 1,
+        "evidence": 0.23,
+        "corr_here": null,
+        "corr_zero": null,
+        "confidence": "boundary"
+      },
+      {
+        "start": 422,
+        "end": 599,
+        "offset": 2,
+        "rows": 178,
+        "evidence": 1041.04,
+        "corr_here": 0.917,
+        "corr_zero": -0.055,
+        "confidence": "high"
+      }
+    ],
+    "shifted_rows": 389
+  },
+  "order": "manifest",
+  "issues": [
+    {
+      "row": 598,
+      "code": "duplicate_text",
+      "severity": "info",
+      "message": "same transcript as row 596"
+    },
+    {
+      "row": 599,
+      "code": "duplicate_text",
+      "severity": "info",
+      "message": "same transcript as row 597"
+    }
+  ]
+}
