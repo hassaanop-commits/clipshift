@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Find off-by-N audio/transcript misalignment and data problems in speech (ASR/TTS) dataset manifests, without the original transcripts."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Muhammad Hassaan" }]
 keywords = ["asr", "speech", "whisper", "dataset", "data-quality", "nemo", "common-voice", "alignment"]
 classifiers = [

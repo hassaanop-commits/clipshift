@@ -3,7 +3,7 @@
 **Find speech-dataset rows where the audio carries another clip's transcript — without the original transcripts, and without running a model.**
 
 [![ci](https://github.com/hassaanop-commits/clipshift/actions/workflows/ci.yml/badge.svg)](https://github.com/hassaanop-commits/clipshift/actions/workflows/ci.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue) ![deps](https://img.shields.io/badge/deps-numpy-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
+![python](https://img.shields.io/badge/python-3.10%2B-blue) ![deps](https://img.shields.io/badge/deps-numpy-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
 
 A row that drops out of a CSV export, a join on the wrong key or an off-by-one in a
 re-upload script silently pairs every following clip with its neighbour's text.
